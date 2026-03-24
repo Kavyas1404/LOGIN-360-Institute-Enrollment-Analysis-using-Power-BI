@@ -1,0 +1,2 @@
+# LOGIN-360-Institute-Enrollment-Analysis-using-Power-BI
+Advanced data modeling techniques were applied, including the creation of calculated columns and DAX measures to derive meaningful metrics such as total enrollments, monthly growth rate, course-wise registrations, and demographic distributions. These measures played a critical role in enabling dynamic and real-time analysis within the dashboard.
